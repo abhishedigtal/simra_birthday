@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Birthday Simra 🎉</title>
+  <style>
+    
+    body{margin:0;padding:0;background:linear-gradient(135deg,#fceabb 0%,#f8b500 100%);font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif;height:100vh;overflow:hidden;position:relative;color:#4b2e83;display:flex;justify-content:center;align-items:center;flex-direction:column;}
+    h1{font-size:4rem;margin-bottom:1rem;text-shadow:0 2px 6px rgba(75,46,131,0.6);animation:textGlow 3s ease-in-out infinite alternate;}
+    @keyframes textGlow{0%{text-shadow:0 0 10px #8e44ad,0 0 20px #8e44ad;}100%{text-shadow:0 0 20px #ff6f91,0 0 40px #ff6f91;}}
+    .emoji{position:absolute;font-size:2.5rem;user-select:none;pointer-events:none;transform-origin:center bottom;animation:popCycle 5s infinite ease-in-out,floatUpDown 4s ease-in-out infinite;}
+    @keyframes popCycle{0%{opacity:0;transform:scale(0.2);}20%{opacity:1;transform:scale(1.2);}40%{opacity:1;transform:scale(1);}80%{opacity:0;transform:scale(0.5);}100%{opacity:0;transform:scale(0.2);}}
+    @keyframes floatUpDown{0%,100%{transform:translateY(0);}50%{transform:translateY(-15px);}}
+  </style>
+</head>
+<body oncontextmenu="return false" onkeydown="return false" onselectstart="return false">
+  <h1>🎉 Happy Birthday Simra! 🥳</h1>
+
+  <script>
+    (function(){
+      const e=['🎉','🥳','🎂','🎈','🎁','🎊','🧁','🎆','🎇','👑'];
+      for(let i=0;i<40;i++){
+        let d=document.createElement('div');
+        d.className='emoji';
+        d.innerText=e[Math.floor(Math.random()*e.length)];
+        d.style.left=Math.random()*100+'vw';
+        d.style.top=Math.random()*100+'vh';
+        d.style.fontSize=(Math.random()*24+22)+'px';
+        d.style.animationDelay=(Math.random()*5)+'s';
+        d.style.animationDuration=(3+Math.random()*4)+'s,4s';
+        document.body.appendChild(d);
+      }
+    })();
+  </script>
+</body>
+</html>
